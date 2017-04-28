@@ -1,1 +1,1 @@
-All rights restricted. Copyright © Flyntlok, LLC. 2017.
+Copyright © Flyntlok, LLC. 2017. All rights restricted. 
